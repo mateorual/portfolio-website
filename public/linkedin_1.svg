@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="800"
+   height="800"
+   viewBox="0 0 211.66667 211.66667"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="linkedin_1.svg"
+   inkscape:version="1.3.1 (91b66b0783, 2023-11-16)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.70822811"
+     inkscape:cx="497.72099"
+     inkscape:cy="336.75591"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       d="m 105.60407,19.832701 c 47.65986,0 86.55948,38.795334 86.55948,86.559439 0,47.76417 -38.79533,86.55949 -86.55948,86.55949 -47.764145,0 -86.559473,-38.79532 -86.559473,-86.55949 0,-47.764105 38.795328,-86.559439 86.559473,-86.559439 z m 0,-17.3119215 c -57.358684,0 -103.8713697,46.5126935 -103.8713697,103.8713605 0,57.35868 46.5126857,103.87138 103.8713697,103.87138 57.35871,0 103.87137,-46.5127 103.87137,-103.87138 0,-57.358667 -46.61696,-103.8713605 -103.87137,-103.8713605 z M 88.292181,71.768386 c 0,4.797259 -3.85868,8.7602 -8.655951,8.7602 -4.797269,0 -8.655949,-3.858647 -8.655949,-8.7602 0,-4.797296 3.85868,-8.760236 8.655949,-8.760236 4.797271,0 8.655951,3.858641 8.655951,8.760236 z m 0,17.20759 h -17.3119 v 51.935684 h 17.3119 z m 25.967829,0 H 96.948119 v 51.935684 h 17.311891 v -24.7164 c 0,-14.91326 17.31191,-16.269016 17.31191,0 v 24.7164 h 17.31188 v -29.09653 c 0,-28.366443 -27.01073,-27.32357 -34.62379,-13.348896 z"
+       id="path3"
+       style="stroke-width:1.04288;fill:#ffffff;fill-opacity:1" />
+  </g>
+</svg>

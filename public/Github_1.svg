@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="3133.3333"
+   height="3086.3999"
+   viewBox="0 0 3133.3333 3086.3999"
+   sodipodi:docname="Github_1.svg"
+   inkscape:version="1.3.1 (91b66b0783, 2023-11-16)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath3">
+      <path
+         d="M 0,2314.8 H 2350 V 0 H 0 Z"
+         transform="translate(-1175.0001,-2211.4667)"
+         id="path3" />
+    </clipPath>
+  </defs>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.25758166"
+     inkscape:cx="1566.4935"
+     inkscape:cy="1541.2588"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1">
+    <inkscape:page
+       x="0"
+       y="0"
+       inkscape:label="1"
+       id="page1"
+       width="3133.3333"
+       height="3086.3999"
+       margin="137.91066 139.88 137.77333 139.87866"
+       bleed="0" />
+  </sodipodi:namedview>
+  <g
+     id="g1"
+     inkscape:groupmode="layer"
+     inkscape:label="1">
+    <g
+       id="group-MC0"
+       style="fill:#ffffff;fill-opacity:1">
+      <path
+         id="path2"
+         d="m 0,0 c -591.237,0 -1070.091,-478.854 -1070.091,-1070.09 0,-502.898 345.07,-920.279 810.628,-1037.943 -5.373,13.387 -8.014,32.148 -8.014,50.818 v 181.961 h -133.784 c -72.22,0 -139.157,32.057 -168.574,90.98 -34.789,64.206 -40.162,163.2 -128.411,224.765 -26.775,21.402 -5.373,42.803 24.043,40.163 56.191,-16.029 101.636,-53.551 144.44,-109.651 42.804,-56.191 61.564,-69.579 141.798,-69.579 37.431,0 96.263,2.642 149.813,10.747 29.416,74.953 80.234,141.798 141.798,173.856 -358.458,42.804 -529.672,219.391 -529.672,460.184 0,104.368 45.445,203.363 120.397,288.97 -24.043,82.966 -56.191,254.181 10.746,321.027 160.559,0 256.822,-104.367 280.865,-131.051 80.234,26.775 168.573,42.803 259.463,42.803 93.621,0 179.229,-16.028 259.463,-42.803 24.042,26.775 120.397,131.051 280.864,131.051 64.206,-64.205 34.79,-238.061 8.015,-321.026 74.951,-82.967 117.755,-184.602 117.755,-288.971 0,-240.793 -168.573,-417.38 -524.299,-454.811 98.995,-50.818 168.573,-195.258 168.573,-302.267 v -243.708 c 0,-8.013 -2.64,-16.028 -2.64,-24.042 417.29,144.44 716.915,540.327 716.915,1008.527 C 1070.091,-478.854 591.236,0 0,0"
+         style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         transform="matrix(1.3333333,0,0,-1.3333333,1566.6667,137.77787)"
+         clip-path="url(#clipPath3)" />
+    </g>
+  </g>
+</svg>
