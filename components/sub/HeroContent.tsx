@@ -52,7 +52,7 @@ const HeroContent = () => {
               <ReactTyped
                 strings={[
                   " Mateo",
-                  " Machine Learning Engineer",
+                  " AI/ML Engineer",
                   " Data Scientist",
                 ]}
                 typeSpeed={50}

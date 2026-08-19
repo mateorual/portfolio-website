@@ -111,7 +111,7 @@ const Contact: React.FC = () => {
               </div>
               
               <p className="mt-6 text-center text-indigo-200 italic">
-                "Swing by for a cup of colombian coffee, and let's stir up some exciting machine learning ideas!"
+                &quot;Swing by for a cup of colombian coffee, and let&apos;s stir up some exciting machine learning ideas!&quot;
               </p>
             </div>
           </motion.div>

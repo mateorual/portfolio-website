@@ -20,16 +20,16 @@ const About = () => {
           className="flex flex-col justify-center"
         >
           <h2 className="text-3xl font-bold text-white mb-6">
-            Machine Learning Engineer & Data Scientist
+            AI Engineer & Data Scientist
           </h2>
           <p className="text-gray-300 mb-4">
-            Currently pursuing my M.Sc. in <a href="https://www.fau.eu/studiengang/artificial-intelligence-msc/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Artificial Intelligence</a> at the <a href="https://www.fau.de/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Friedrich-Alexander-Universität Erlangen-Nürnberg</a>, where I'm turning complex algorithms into my daily playground. When I'm not wrestling with neural networks, you'll find me diving into the fascinating world of data analytics.
+            Currently pursuing my M.Sc. in <a href="https://www.fau.eu/studiengang/artificial-intelligence-msc/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Artificial Intelligence</a> at the <a href="https://www.fau.de/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Friedrich-Alexander-Universität Erlangen-Nürnberg</a>, where I&apos;m turning complex algorithms into my daily playground. When I&apos;m not wrestling with neural networks, you&apos;ll find me diving into the fascinating world of data analytics.
           </p>
           <p className="text-gray-300 mb-4">
-            I'm passionate about harnessing the power of machine learning and data analytics to drive smart business decisions. There's something magical about transforming raw data into actionable insights that can reshape strategies and create real-world impact.
+            I&apos;m passionate about harnessing the power of machine learning and data analytics to drive smart business decisions. There&apos;s something magical about transforming raw data into actionable insights that can reshape strategies and create real-world impact.
           </p>
           <p className="text-gray-300">
-            In my free time, I enjoy exploring the intersection of AI and finance—a domain where algorithms meet markets in fascinating ways. Whether it's predicting market trends or optimizing investment strategies, I find the potential of AI in finance endlessly intriguing. I'm always up for a good conversation about the latest ML research paper or financial technology innovations!
+            In my free time, I enjoy exploring the intersection of AI and finance—a domain where algorithms meet markets in fascinating ways. Whether it&apos;s predicting market trends or optimizing investment strategies, I find the potential of AI in finance endlessly intriguing. I&apos;m always up for a good conversation about the latest ML research paper or financial technology innovations!
           </p>
           
           <div className="mt-8 flex space-x-4">

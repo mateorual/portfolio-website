@@ -37,11 +37,12 @@ const Navbar = () => {
 
         {/* Desktop menu */}
         <div className="hidden md:flex items-center justify-between w-auto h-auto border border-[#7042f861] bg-[#0300145e] px-[20px] py-[10px] rounded-full text-gray-200">
-          <a href="#about-me" className="mx-4 cursor-pointer">About me</a>
-          <a href="#skills" className="mx-4 cursor-pointer">Skills</a>
-          <a href="#projects" className="mx-4 cursor-pointer">Projects</a>
-          <a href="/Curriculum Vitae_MateoRuiz.pdf" target="_blank" rel="noopener noreferrer" className="mx-4 cursor-pointer">CV</a>
-          <a href="#contact" className="mx-4 cursor-pointer">Contact</a>
+          <a href="#about-me" className="mx-4 cursor-pointer transition-colors duration-300 hover:text-purple-400">About me</a>
+          <a href="#skills" className="mx-4 cursor-pointer transition-colors duration-300 hover:text-purple-400">Skills</a>
+          <a href="#news" className="mx-4 cursor-pointer transition-colors duration-300 hover:text-purple-400">News</a>
+          <a href="#projects" className="mx-4 cursor-pointer transition-colors duration-300 hover:text-purple-400">Projects</a>
+          <a href="/Curriculum Vitae_MateoRuiz.pdf" target="_blank" rel="noopener noreferrer" className="mx-4 cursor-pointer transition-colors duration-300 hover:text-purple-400">CV</a>
+          <a href="#contact" className="mx-4 cursor-pointer transition-colors duration-300 hover:text-purple-400">Contact</a>
         </div>
 
         {/* Social icons */}
@@ -64,11 +65,12 @@ const Navbar = () => {
       {mobileMenuOpen && (
         <div className="md:hidden absolute top-[65px] left-0 w-full bg-[#03001417] backdrop-blur-md">
           <div className="flex flex-col items-center py-4">
-            <a href="#about-me" className="py-2 text-gray-300" onClick={toggleMobileMenu}>About me</a>
-            <a href="#skills" className="py-2 text-gray-300" onClick={toggleMobileMenu}>Skills</a>
-            <a href="#projects" className="py-2 text-gray-300" onClick={toggleMobileMenu}>Projects</a>
-            <a href="/Curriculum Vitae_MateoRuiz.pdf" target="_blank" rel="noopener noreferrer" className="py-2 text-gray-300" onClick={toggleMobileMenu}>CV</a>
-            <a href="#contact" className="py-2 text-gray-300" onClick={toggleMobileMenu}>Contact</a>
+            <a href="#about-me" className="py-2 text-gray-300 transition-colors duration-300 hover:text-purple-400" onClick={toggleMobileMenu}>About me</a>
+            <a href="#skills" className="py-2 text-gray-300 transition-colors duration-300 hover:text-purple-400" onClick={toggleMobileMenu}>Skills</a>
+            <a href="#news" className="py-2 text-gray-300 transition-colors duration-300 hover:text-purple-400" onClick={toggleMobileMenu}>News</a>
+            <a href="#projects" className="py-2 text-gray-300 transition-colors duration-300 hover:text-purple-400" onClick={toggleMobileMenu}>Projects</a>
+            <a href="/Curriculum Vitae_MateoRuiz.pdf" target="_blank" rel="noopener noreferrer" className="py-2 text-gray-300 transition-colors duration-300 hover:text-purple-400" onClick={toggleMobileMenu}>CV</a>
+            <a href="#contact" className="py-2 text-gray-300 transition-colors duration-300 hover:text-purple-400" onClick={toggleMobileMenu}>Contact</a>
           </div>
           <div className="flex justify-center gap-5 py-4">
             {Socials.map((social) => (

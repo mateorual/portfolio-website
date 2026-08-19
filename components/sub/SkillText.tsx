@@ -32,7 +32,7 @@ const SkillText = () => {
         variants={slideInFromRight(0.5)}
         className='cursive text-[25px] text-gray-200 mb-10 mt-[10px] text-center'
         >
-            "Once you stop learning, you start dying."
+            &quot;Once you stop learning, you start dying.&quot;
             
         </motion.div>
     </div>

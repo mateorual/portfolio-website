@@ -15,15 +15,16 @@ const ProjectCard = ({ src, title, description, link }: Props) => {
     <Link href={link} passHref>
       <CardSpotlight className="h-full cursor-pointer group relative" radius={500} color="rgba(255, 255, 255, 0.1)">
         <div className="relative overflow-hidden rounded-md h-full">
-          <Image
-            src={src}
-            alt={title}
-            width={1000}
-            height={1000}
-            className="w-full object-cover h-48"
-          />
+          <div className="relative w-full aspect-[16/9] overflow-hidden">
+            <Image
+              src={src}
+              alt={title}
+              fill
+              className="object-cover"
+            />
+          </div>
 
-          <div className="relative p-4">
+          <div className="relative p-6">
             <h1 className="text-2xl font-semibold text-white">{title}</h1>
             <p className="mt-2 text-gray-300">{description}</p>
           </div>

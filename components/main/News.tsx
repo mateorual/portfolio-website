@@ -16,7 +16,7 @@ const newsItems: NewsItem[] = [
     id: 1,
     date: "April 2025",
     title: "Working on a Research Project",
-    content: "Normalizing flows-based anomaly detection for congenital heart disease.",
+    content: "Normalizing flows-based anomaly detection for congenital heart disease at the <a href='https://www.mad.tf.fau.de/' target='_blank' rel='noopener noreferrer' class='text-cyan-400 hover:underline'>Mad Lab</a>",
     category: "Update"
   }
 ];
@@ -72,7 +72,10 @@ const News = () => {
                   {item.title}
                 </h3>
                 
-                <p className="text-gray-300 leading-relaxed">{item.content}</p>
+                <p 
+                  className="text-gray-300 leading-relaxed"
+                  dangerouslySetInnerHTML={{ __html: item.content }}
+                />
                 
                 <div className={`h-1 w-full mt-6 rounded-full overflow-hidden ${
                   activeItem === item.id ? 'opacity-100' : 'opacity-40'

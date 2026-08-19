@@ -47,38 +47,44 @@ const LightProjects = () => {
         My Projects
       </h1>
       
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 px-4 max-w-6xl mx-auto">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 px-10 max-w-[1600px] mx-auto">
         {projectData.map((project, index) => (
           <div 
             key={index}
-            className="bg-black/20 border border-white/10 rounded-xl overflow-hidden hover:border-white/20 transition-all duration-300"
+            className="bg-black/20 border border-white/10 rounded-xl overflow-hidden hover:border-white/30 transition-all duration-300 h-[400px]"
           >
-            <div className="relative w-full h-48">
-              <Image
-                src={project.src}
-                alt={project.title}
-                fill
-                loading="lazy"
-                className="object-cover"
-              />
-            </div>
-            
-            <div className="p-6">
-              <h3 className="text-xl font-bold text-white mb-2">{project.title}</h3>
-              <p className="text-gray-300 mb-4">{project.description}</p>
-              
-              <a 
-                href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
-              >
-                View Project
-                <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                </svg>
-              </a>
-            </div>
+            <a 
+              href={project.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block h-full"
+            >
+              <div className="flex flex-col h-full">
+                <div className="relative w-full aspect-[16/9] overflow-hidden">
+                  <Image
+                    src={project.src}
+                    alt={project.title}
+                    fill
+                    loading="lazy"
+                    className="object-cover"
+                  />
+                </div>
+                
+                <div className="p-6 flex-grow">
+                  <h3 className="text-xl font-bold text-white mb-2">{project.title}</h3>
+                  <p className="text-gray-300 mb-4">{project.description}</p>
+                </div>
+                
+                <div className="px-6 pb-4">
+                  <span className="inline-flex items-center text-sm text-cyan-400 hover:text-cyan-300 transition-colors group">
+                    View Project
+                    <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 ml-1 transition-transform duration-300 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </a>
           </div>
         ))}
       </div>

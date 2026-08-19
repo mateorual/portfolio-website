@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { ReactTyped } from "react-typed";
 import {
@@ -13,6 +13,11 @@ import Image from "next/image";
 
 const HeroAbout = () => {
   const [showMore, setShowMore] = useState(false);
+  const [isMounted, setIsMounted] = useState(false);
+
+  useEffect(() => {
+    setIsMounted(true);
+  }, []);
 
   const handleLearnMoreClick = () => {
     setShowMore(!showMore);
@@ -20,6 +25,21 @@ const HeroAbout = () => {
 
   return (
     <div className="flex flex-col items-center justify-center py-20 relative z-[35]" id="about-me">
+      {/* Background video */}
+      {isMounted && (
+        <div className="absolute inset-0 w-full h-full z-[-1] opacity-30 overflow-hidden">
+          <video
+            className="w-full h-[200%] object-cover absolute bottom-0"
+            autoPlay
+            loop
+            muted
+            playsInline
+            src="/blackhole.webm"
+            style={{ transform: "scale(1.2)" }}
+          />
+        </div>
+      )}
+      
       <h1 className="text-[40px] font-semibold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500 py-10">
         About Me
       </h1>
@@ -50,7 +70,7 @@ const HeroAbout = () => {
               <ReactTyped
                 strings={[
                   " Mateo",
-                  " Machine Learning Engineer",
+                  " AI/ML Engineer",
                   " Data Scientist",
                 ]}
                 typeSpeed={50}
@@ -64,17 +84,14 @@ const HeroAbout = () => {
             variants={slideInFromLeft(0.8)}
             className="text-gray-300 mb-4"
           >
-            I&apos;m currently pursuing my M.Sc. in <a href="https://www.fau.eu/studiengang/artificial-intelligence-msc/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Artificial Intelligence</a> at the <a href="https://www.fau.de/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Friedrich-Alexander-Universität Erlangen-Nürnberg</a>, where neural networks and algorithms are my daily playground! I&apos;m passionate about machine learning, mathematics, and statistics, driven by a natural curiosity 
-            and a commitment to continuous self-improvement. My journey is fueled by a deep love for learning and evolving my skills, 
-            always striving to push the boundaries of my knowledge.
-            I’m currently pursuing an M.Sc. in <a href="https://www.fau.eu/studiengang/artificial-intelligence-msc/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Artificial Intelligence</a> at the <a href="https://www.fau.de/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Friedrich-Alexander-Universität Erlangen-Nürnberg</a>, where I focus on machine learning, data analysis, and applied statistics. I'm particularly interested in how these tools can be used to better understand and solve problems in finance, business and medicine.
+            I&apos;m currently pursuing an M.Sc. in <a href="https://www.fau.eu/studiengang/artificial-intelligence-msc/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Artificial Intelligence</a> at the <a href="https://www.fau.de/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Friedrich-Alexander-Universität Erlangen-Nürnberg</a>, where I focus on machine learning, data analytics, and applied statistics. I&apos;m particularly interested in how these tools can be used to better understand and solve problems in finance, business and medicine.
           </motion.p>
           
           <motion.p
             variants={slideInFromLeft(0.8)}
             className="text-gray-300 mb-4"
           >
-            Outside of work and study, I enjoy exploring new places with my wife, watching football (I'm a proud Barcelona supporter), and cooking Colombian dishes. I find joy in small things, coffee, food and travel are a big part of how I recharge.
+            Outside of work and study, I enjoy exploring new places with my beautiful wife, watching soccer (I&apos;m a proud Barcelona supporter), and cooking Colombian dishes. I find joy in small things. Enjoy a good cup of Colombian coffee, go for a run, time in nature and travel are a big part of how I recharge.
           </motion.p>
 
           {showMore && (
@@ -83,7 +100,7 @@ const HeroAbout = () => {
                 variants={slideInFromLeft(0.8)}
                 className="text-gray-300 mb-4"
               >
-                I stay curious by reading and watching content about the latest trends in AI, especially in finance-related topics like algorithmic trading, forecasting, and data-driven decision-making. I'm always looking for practical ways to apply what I learn and grow as a data-driven problem solver.
+                I stay curious by reading and watching content about the latest trends in AI, especially in finance-related topics like algorithmic trading, forecasting, and data-driven decision-making. I&apos;m always looking for practical ways to apply what I learn and grow as a data-driven problem solver.
               </motion.p>
               
               <motion.p

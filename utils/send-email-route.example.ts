@@ -1,6 +1,8 @@
 import { NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
 
+// Example server route for a future Vercel/Node deployment.
+// Static exports cannot run this file from app/api.
 export async function POST(request: Request) {
   try {
     const { name, email, message } = await request.json();

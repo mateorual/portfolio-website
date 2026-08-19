@@ -3,10 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "set NODE_OPTIONS=--max-old-space-size=12288 && next dev",
+    "dev": "next dev",
     "build": "next build",
+    "build:optimized": "next build",
+    "build:clean": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "analyze": "next build"
   },
   "dependencies": {
     "@heroicons/react": "^2.0.18",
