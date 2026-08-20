@@ -24,8 +24,7 @@ const Skills = () => {
     return (
       <section
         id="skills"
-        className="flex flex-col items-center justify-center gap-3 h-full relative overflow-hidden pb-80 py-20"
-        style={{ transform: "scale(0.9" }}
+        className="flex flex-col items-center justify-center gap-3 h-full relative overflow-hidden py-24"
       >
         <h1 className="text-[40px] font-semibold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500 py-10">
           My Skills
@@ -41,8 +40,7 @@ const Skills = () => {
   return (
     <section
       id="skills"
-      className="flex flex-col items-center justify-center gap-3 h-full relative overflow-hidden pb-80 py-20"
-      style={{ transform: "scale(0.9" }}
+      className="flex flex-col items-center justify-center gap-3 h-full relative overflow-hidden py-24"
     >
       <SkillText />
 
@@ -54,6 +52,7 @@ const Skills = () => {
             width={image.width}
             height={image.height}
             index={index}
+            skillName={image.skill_name}
           />
         ))}
       </div>
@@ -66,6 +65,7 @@ const Skills = () => {
             width={image.width}
             height={image.height}
             index={index}
+            skillName={image.skill_name}
           />
         ))}
       </div>
@@ -77,6 +77,7 @@ const Skills = () => {
             width={image.width}
             height={image.height}
             index={index}
+            skillName={image.skill_name}
           />
         ))}
       </div>
@@ -88,13 +89,15 @@ const Skills = () => {
             width={image.width}
             height={image.height}
             index={index}
+            skillName={image.skill_name}
           />
         ))}
       </div>
       
       {isMounted && (
-        <div className="w-full h-full absolute">
-          <div className="w-full h-full z-[-10] opacity-30 absolute flex items-center justify-center bg-cover">
+        <div className="pointer-events-none absolute inset-0 z-[-10]">
+          <div className="absolute inset-0 bg-[#030014]/70" />
+          <div className="absolute flex h-full w-full items-center justify-center bg-cover opacity-15 blur-[1px]">
             <video
               className="w-full h-auto"
               preload="auto"

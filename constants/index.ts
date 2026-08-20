@@ -59,6 +59,18 @@ export const Skill_data = [
       width: 80,
       height: 80,
     },
+    {
+      skill_name: "R",
+      Image: "/r-lang.svg",
+      width: 80,
+      height: 80,
+    },
+    {
+      skill_name: "statsmodels",
+      Image: "/statsmodels.svg",
+      width: 80,
+      height: 80,
+    },
   
   ];
   
@@ -207,10 +219,22 @@ export const Skill_data = [
   
   export const Other_skill = [
     {
-      skill_name: "Go",
+      skill_name: "PyQt",
       Image: "/pyqt.svg",
       width: 180,
       height: 180,
+    },
+    {
+      skill_name: "QuantConnect / LEAN",
+      Image: "",
+      width: 80,
+      height: 80,
+    },
+    {
+      skill_name: "DuckDB",
+      Image: "/duckdb.svg",
+      width: 80,
+      height: 80,
     },
   ];
   

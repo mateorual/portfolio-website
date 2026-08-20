@@ -12,7 +12,7 @@ export default function Home() {
   // Full version with all components
   return (
     <main className="h-full w-full">
-      <div className="flex flex-col gap-20">
+      <div className="flex flex-col gap-8 md:gap-12">
         {/* About Section */}
         <section id="about">
           <HeroAbout />

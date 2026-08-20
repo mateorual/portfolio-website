@@ -2,22 +2,49 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { slideInFromTop, slideInFromLeft, slideInFromRight } from "@/utils/motion";
+import SectionHeader from "../sub/SectionHeader";
 
 interface NewsItem {
   id: number;
   date: string;
   title: string;
-  content: string;
+  content: React.ReactNode;
   category: string;
 }
 
 const newsItems: NewsItem[] = [
   {
     id: 1,
-    date: "April 2025",
-    title: "Working on a Research Project",
-    content: "Normalizing flows-based anomaly detection for congenital heart disease at the <a href='https://www.mad.tf.fau.de/' target='_blank' rel='noopener noreferrer' class='text-cyan-400 hover:underline'>Mad Lab</a>",
-    category: "Update"
+    date: "July 2026",
+    title: "M.Sc. Thesis Completed",
+    content: (
+      <>
+        Completed and successfully presented my thesis, <span className="italic">Machine Learning-Based Recognition and Differentiation of Porcine Voice Acoustics for Longitudinal Assessment of Laryngeal Surgical Outcomes</span>, carried out in cooperation with <a href="https://www.ucla.edu/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">UCLA</a>.
+      </>
+    ),
+    category: "Thesis"
+  },
+  {
+    id: 2,
+    date: "July 2026",
+    title: "Co-Authored Paper Published",
+    content: (
+      <>
+        The paper <a href="https://onlinelibrary.wiley.com/doi/10.1002/lary.70738" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Vocal Outcomes After Cell-Based Outer Vocal Fold Implant in Porcine Bilateral Vocal Fold Resection</a>, for which I was a co-author, is now available online in <span className="italic">The Laryngoscope</span>.
+      </>
+    ),
+    category: "Publication"
+  },
+  {
+    id: 3,
+    date: "Ongoing",
+    title: "Research Project at IDEA Lab",
+    content: (
+      <>
+        Currently working with the <a href="https://www.idea.tf.fau.eu/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">IDEA Lab</a> on Tabular Foundation Models for machine-learning-based prediction of risk and prognostic factors for liver metastasis from pancreatic neuroendocrine tumors.
+      </>
+    ),
+    category: "Research"
   }
 ];
 
@@ -25,17 +52,17 @@ const News = () => {
   const [activeItem, setActiveItem] = useState<number | null>(null);
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen w-full py-20 relative z-[35]">
-      <motion.div
-        variants={slideInFromTop}
-        initial="hidden"
-        animate="visible"
-        className="text-[40px] font-semibold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500 py-10"
-      >
-        Latest News & Updates
+    <div className="flex flex-col items-center justify-center w-full py-24 relative z-[35]">
+      <motion.div variants={slideInFromTop} initial="hidden" animate="visible">
+        <SectionHeader
+          eyebrow="Recent Highlights"
+          title="Latest News & Updates"
+          description="Research milestones, publications, and ongoing work that reflect where my interests in applied machine learning are moving next."
+          className="mb-14"
+        />
       </motion.div>
 
-      <div className="w-full max-w-5xl px-4 md:px-0 mx-auto">
+      <div className="w-full max-w-6xl px-4 md:px-0 mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {newsItems.map((item, index) => (
             <motion.div
@@ -72,10 +99,7 @@ const News = () => {
                   {item.title}
                 </h3>
                 
-                <p 
-                  className="text-gray-300 leading-relaxed"
-                  dangerouslySetInnerHTML={{ __html: item.content }}
-                />
+                <p className="text-gray-300 leading-relaxed">{item.content}</p>
                 
                 <div className={`h-1 w-full mt-6 rounded-full overflow-hidden ${
                   activeItem === item.id ? 'opacity-100' : 'opacity-40'

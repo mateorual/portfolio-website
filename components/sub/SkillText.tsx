@@ -7,7 +7,7 @@ import { SparklesIcon } from '@heroicons/react/24/solid'
 const SkillText = () => {
   return (
     <div className='w-full h-auto flex flex-col items-center justify-center'>
-<motion.div
+        <motion.div
           variants={slideInFromTop}
           className="Welcome-box py-[10px] px-[9px] border border-[#7042f88b] opacity-[0.9]"
         >
@@ -26,11 +26,13 @@ const SkillText = () => {
   </span>
         </motion.div>
 
-        
+        <p className="max-w-3xl px-4 text-center text-sm leading-7 text-slate-300 md:text-base">
+          A compact overview of the languages, libraries, cloud tools, and quantitative workflows I use to move from messy data to reliable models and interpretable results.
+        </p>
         
         <motion.div
         variants={slideInFromRight(0.5)}
-        className='cursive text-[25px] text-gray-200 mb-10 mt-[10px] text-center'
+        className='cursive text-[25px] text-gray-200 mb-10 mt-[18px] text-center'
         >
             &quot;Once you stop learning, you start dying.&quot;
             

@@ -6,17 +6,43 @@ interface NewsItem {
   id: number;
   date: string;
   title: string;
-  content: string;
+  content: React.ReactNode;
   category: string;
 }
 
 const newsItems: NewsItem[] = [
   {
     id: 1,
-    date: "April 2025",
-    title: "Working on a Research Project",
-    content: "Normalizing flows-based anomaly detection for congenital heart disease.",
-    category: "Update"
+    date: "July 2026",
+    title: "M.Sc. Thesis Completed",
+    content: (
+      <>
+        Completed and successfully presented my thesis, <span className="italic">Machine Learning-Based Recognition and Differentiation of Porcine Voice Acoustics for Longitudinal Assessment of Laryngeal Surgical Outcomes</span>, carried out in cooperation with <a href="https://www.ucla.edu/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">UCLA</a>.
+      </>
+    ),
+    category: "Thesis"
+  },
+  {
+    id: 2,
+    date: "July 2026",
+    title: "Co-Authored Paper Published",
+    content: (
+      <>
+        The paper <a href="https://onlinelibrary.wiley.com/doi/10.1002/lary.70738" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Vocal Outcomes After Cell-Based Outer Vocal Fold Implant in Porcine Bilateral Vocal Fold Resection</a>, for which I was a co-author, is now available online in <span className="italic">The Laryngoscope</span>.
+      </>
+    ),
+    category: "Publication"
+  },
+  {
+    id: 3,
+    date: "Ongoing",
+    title: "Research Project at IDEA Lab",
+    content: (
+      <>
+        Currently working with the <a href="https://www.idea.tf.fau.eu/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">IDEA Lab</a> on Tabular Foundation Models for machine-learning-based prediction of risk and prognostic factors for liver metastasis from pancreatic neuroendocrine tumors.
+      </>
+    ),
+    category: "Research"
   }
 ];
 

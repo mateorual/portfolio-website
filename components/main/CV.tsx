@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { slideInFromTop } from "@/utils/motion";
-import Image from "next/image";
+import SectionHeader from "../sub/SectionHeader";
 
 const CV = () => {
   const [isPreviewOpen, setIsPreviewOpen] = useState(false);
@@ -17,10 +17,13 @@ const CV = () => {
   };
 
   return (
-    <div className="flex flex-col items-center justify-center py-20 relative z-[35]" id="cv">
-      <h1 className="text-[40px] font-semibold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500 py-10">
-        Curriculum Vitae
-      </h1>
+    <div className="flex flex-col items-center justify-center py-24 relative z-[35]" id="cv">
+      <SectionHeader
+        eyebrow="Resume"
+        title="Curriculum Vitae"
+        description="A concise overview of my education, technical profile, projects, and professional experience."
+        className="mb-12"
+      />
       
       <motion.div 
         initial="hidden"

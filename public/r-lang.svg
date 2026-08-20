@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">R programming language</title>
+  <defs>
+    <linearGradient id="rBlue" x1="20" x2="108" y1="24" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c7d9ef"/>
+      <stop offset="0.48" stop-color="#7d99c4"/>
+      <stop offset="1" stop-color="#305c9a"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="64" cy="64" rx="54" ry="39" fill="#eef3f9"/>
+  <ellipse cx="64" cy="64" rx="46" ry="31" fill="url(#rBlue)"/>
+  <ellipse cx="58" cy="60" rx="30" ry="19" fill="#f8fbff"/>
+  <path fill="#1f4e93" d="M70 50h19c11 0 18 5 18 14 0 7-4 12-11 14l14 22H93L81 80h-9v20H56V50h14Zm2 12v7h15c3 0 5-1 5-4s-2-3-5-3H72Z"/>
+</svg>
