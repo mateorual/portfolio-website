@@ -24,16 +24,22 @@ const Navbar = () => {
   return (
     <nav className="w-full h-[65px] fixed top-0 shadow-lg shadow-[#2A0E61]/40 bg-[#03001455] backdrop-blur-md z-50 px-4 md:px-10 border-b border-white/5">
       <div className="w-full h-full flex flex-row items-center justify-between m-auto">
-        <a href="#about-me" className="flex flex-row items-center">
+        <a
+          href="#about-me"
+          className="group flex flex-row items-center gap-3"
+          aria-label="Mateo Ruiz Alvarez, back to top"
+        >
           <Image
             src="/learning.png"
             alt="logo"
             width={50}
             height={50}
-            className="cursor-pointer hover:animate-slowspin"
+            className="cursor-pointer group-hover:animate-slowspin"
           />
-          <span className="font-bold ml-[10px] hidden md:block text-gray-300">
-            Data Science | ML | Quant Finance
+          <span className="hidden md:block rounded-full bg-gradient-to-br from-purple-500 to-cyan-500 p-[2px] shadow-lg shadow-purple-500/20 transition-shadow duration-300 group-hover:shadow-cyan-500/30">
+            <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#030014] text-sm font-bold tracking-wider text-white">
+              MR
+            </span>
           </span>
         </a>
 

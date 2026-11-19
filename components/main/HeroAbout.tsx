@@ -10,12 +10,6 @@ import {
 } from "@/utils/motion";
 import { SparklesIcon } from "@heroicons/react/24/solid";
 import Image from "next/image";
-
-const highlights = [
-  { value: "M.Sc. AI", label: "FAU Erlangen-Nürnberg, 2026" },
-  { value: "1", label: "Peer-reviewed publication" },
-  { value: "6", label: "Projects in ML, AI & quant finance" },
-];
 import { FaEnvelope, FaFileAlt, FaGithub, FaLinkedin } from "react-icons/fa";
 
 const HeroAbout = () => {
@@ -120,23 +114,6 @@ const HeroAbout = () => {
               </motion.p>
             </>
           )}
-
-          <motion.dl
-            variants={slideInFromLeft(0.9)}
-            className="mt-4 grid grid-cols-3 gap-3"
-          >
-            {highlights.map((item) => (
-              <div
-                key={item.label}
-                className="rounded-xl border border-white/10 bg-white/[0.03] px-3 py-3 backdrop-blur-sm"
-              >
-                <dt className="text-lg font-semibold text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-cyan-400 md:text-xl">
-                  {item.value}
-                </dt>
-                <dd className="mt-0.5 text-xs leading-5 text-slate-400">{item.label}</dd>
-              </div>
-            ))}
-          </motion.dl>
 
           <div className="mt-8 flex flex-wrap gap-3">
             <motion.a
