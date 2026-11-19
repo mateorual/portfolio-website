@@ -17,7 +17,7 @@ const Navbar = () => {
     { label: "Skills", href: "#skills" },
     { label: "News", href: "#news" },
     { label: "Projects", href: "#projects" },
-    { label: "CV", href: "/Curriculum Vitae_MateoRuiz.pdf", external: true },
+    { label: "CV", href: "#cv" },
     { label: "Contact", href: "#contact" },
   ];
 
@@ -33,7 +33,7 @@ const Navbar = () => {
             className="cursor-pointer hover:animate-slowspin"
           />
           <span className="font-bold ml-[10px] hidden md:block text-gray-300">
-            Data Science | Machine Learning
+            Data Science | ML | Quant Finance
           </span>
         </a>
 
@@ -50,8 +50,6 @@ const Navbar = () => {
             <a
               key={item.label}
               href={item.href}
-              target={item.external ? "_blank" : undefined}
-              rel={item.external ? "noopener noreferrer" : undefined}
               className="mx-4 cursor-pointer transition-colors duration-300 hover:text-purple-400"
             >
               {item.label}
@@ -81,8 +79,6 @@ const Navbar = () => {
               <a
                 key={item.label}
                 href={item.href}
-                target={item.external ? "_blank" : undefined}
-                rel={item.external ? "noopener noreferrer" : undefined}
                 className="py-2 text-gray-300 transition-colors duration-300 hover:text-purple-400"
                 onClick={toggleMobileMenu}
               >

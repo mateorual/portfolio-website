@@ -23,7 +23,7 @@ const About = () => {
             AI Engineer & Data Scientist
           </h2>
           <p className="text-gray-300 mb-4">
-            I&apos;m currently pursuing an M.Sc. in <a href="https://www.fau.eu/degree-program/artificial-intelligence-ai-m-sc/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Artificial Intelligence</a> at the <a href="https://www.fau.de/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Friedrich-Alexander-Universität Erlangen-Nürnberg</a>, where I focus on machine learning, data analytics, and applied statistics.
+            I hold an M.Sc. in <a href="https://www.fau.eu/degree-program/artificial-intelligence-ai-m-sc/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Artificial Intelligence</a> at the <a href="https://www.fau.de/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Friedrich-Alexander-Universität Erlangen-Nürnberg</a>, where I focused on machine learning, data analytics, and applied statistics.
           </p>
           <p className="text-gray-300 mb-4">
             My strongest curiosity sits where data becomes decisions: using data science and machine learning to understand business problems, reveal patterns, and turn analytical, mathematical, and statistical thinking into practical strategy. I&apos;m especially drawn to finance, from data analytics and quantitative analysis to the ideas behind quantitative finance.

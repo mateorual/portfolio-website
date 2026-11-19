@@ -12,6 +12,28 @@ interface NewsItem {
 
 const newsItems: NewsItem[] = [
   {
+    id: 5,
+    date: "November 2026",
+    title: "New Quantitative Finance Projects",
+    content: (
+      <>
+        Published two systematic-trading research projects: <a href="https://github.com/mateorual/regime-aware-trend-following" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Regime-Aware Trend Following</a>, which measures how much look-ahead bias inflates HMM regime filters, and <a href="https://github.com/mateorual/portfolio-construction-lab" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Portfolio Construction Lab</a>, a walk-forward comparison of six portfolio construction methods.
+      </>
+    ),
+    category: "Project"
+  },
+  {
+    id: 4,
+    date: "November 2026",
+    title: "M.Sc. in Artificial Intelligence Completed",
+    content: (
+      <>
+        Graduated with an M.Sc. in <a href="https://www.fau.eu/degree-program/artificial-intelligence-ai-m-sc/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Artificial Intelligence</a> from the <a href="https://www.fau.de/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)</a> at the beginning of November 2026.
+      </>
+    ),
+    category: "Milestone"
+  },
+  {
     id: 1,
     date: "July 2026",
     title: "M.Sc. Thesis Completed",
@@ -35,11 +57,11 @@ const newsItems: NewsItem[] = [
   },
   {
     id: 3,
-    date: "Ongoing",
+    date: "Completed",
     title: "Research Project at IDEA Lab",
     content: (
       <>
-        Currently working with the <a href="https://www.idea.tf.fau.eu/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">IDEA Lab</a> on Tabular Foundation Models for machine-learning-based prediction of risk and prognostic factors for liver metastasis from pancreatic neuroendocrine tumors.
+        Completed a research project with the <a href="https://www.idea.tf.fau.eu/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">IDEA Lab</a> on Tabular Foundation Models for machine-learning-based prediction of risk and prognostic factors for liver metastasis from pancreatic neuroendocrine tumors. The code is available on <a href="https://github.com/mateorual/TabPFN_Liver_Metastasis" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">GitHub</a>.
       </>
     ),
     category: "Research"

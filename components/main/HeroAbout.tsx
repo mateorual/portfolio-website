@@ -10,6 +10,12 @@ import {
 } from "@/utils/motion";
 import { SparklesIcon } from "@heroicons/react/24/solid";
 import Image from "next/image";
+
+const highlights = [
+  { value: "M.Sc. AI", label: "FAU Erlangen-Nürnberg, 2026" },
+  { value: "1", label: "Peer-reviewed publication" },
+  { value: "6", label: "Projects in ML, AI & quant finance" },
+];
 import { FaEnvelope, FaFileAlt, FaGithub, FaLinkedin } from "react-icons/fa";
 
 const HeroAbout = () => {
@@ -59,7 +65,7 @@ const HeroAbout = () => {
           >
             <SparklesIcon className="text-[#b49bff] mr-[10px] h-5 w-5" />
             <h1 className="Welcome-text text-[15px]">
-              Machine Learning Engineer Portfolio
+              Data Science · Machine Learning · Quantitative Finance
             </h1>
           </motion.div>
 
@@ -72,8 +78,9 @@ const HeroAbout = () => {
               <ReactTyped
                 strings={[
                   " Mateo",
-                  " AI/ML Engineer",
-                  " Data Scientist",
+                  " an AI/ML Engineer",
+                  " a Data Scientist",
+                  " a Quantitative Researcher",
                 ]}
                 typeSpeed={50}
                 backSpeed={50}
@@ -86,7 +93,7 @@ const HeroAbout = () => {
             variants={slideInFromLeft(0.8)}
             className="text-gray-300 mb-4"
           >
-            I&apos;m currently pursuing an M.Sc. in <a href="https://www.fau.eu/degree-program/artificial-intelligence-ai-m-sc/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Artificial Intelligence</a> at the <a href="https://www.fau.de/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Friedrich-Alexander-Universität Erlangen-Nürnberg</a>, where I focus on machine learning, data analytics, and applied statistics.
+            I hold an M.Sc. in <a href="https://www.fau.eu/degree-program/artificial-intelligence-ai-m-sc/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Artificial Intelligence</a> at the <a href="https://www.fau.de/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Friedrich-Alexander-Universität Erlangen-Nürnberg</a>, where I focused on machine learning, data analytics, and applied statistics.
           </motion.p>
 
           <motion.p
@@ -113,6 +120,23 @@ const HeroAbout = () => {
               </motion.p>
             </>
           )}
+
+          <motion.dl
+            variants={slideInFromLeft(0.9)}
+            className="mt-4 grid grid-cols-3 gap-3"
+          >
+            {highlights.map((item) => (
+              <div
+                key={item.label}
+                className="rounded-xl border border-white/10 bg-white/[0.03] px-3 py-3 backdrop-blur-sm"
+              >
+                <dt className="text-lg font-semibold text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-cyan-400 md:text-xl">
+                  {item.value}
+                </dt>
+                <dd className="mt-0.5 text-xs leading-5 text-slate-400">{item.label}</dd>
+              </div>
+            ))}
+          </motion.dl>
 
           <div className="mt-8 flex flex-wrap gap-3">
             <motion.a
@@ -171,8 +195,8 @@ const HeroAbout = () => {
             </div>
 
             <div className="absolute -bottom-4 -right-4 bg-black/80 backdrop-blur-sm p-3 rounded-lg border border-white/10">
-              <div className="text-sm font-medium text-white">Mateo</div>
-              <div className="text-xs text-gray-400">ML Engineer</div>
+              <div className="text-sm font-medium text-white">Mateo Ruiz Alvarez</div>
+              <div className="text-xs text-gray-400">M.Sc. AI · Data Scientist</div>
             </div>
           </div>
         </motion.div>
