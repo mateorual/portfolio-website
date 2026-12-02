@@ -18,13 +18,13 @@ export const Skill_data = [
       height: 80,
     },
     {
-      skill_name: "Scikit Learn",
+      skill_name: "scikit-learn",
       Image: "/scikit_learn.svg",
       width: 95,
       height: 95,
     },
     {
-      skill_name: "Numpy",
+      skill_name: "NumPy",
       Image: "/numpy.svg",
       width: 80,
       height: 80,
@@ -66,7 +66,7 @@ export const Skill_data = [
       height: 80,
     },
     {
-      skill_name: "statsmodels",
+      skill_name: "Statsmodels",
       Image: "/statsmodels.svg",
       width: 80,
       height: 80,
@@ -143,24 +143,30 @@ export const Skill_data = [
       width: 80,
       height: 80,
     },
+    {
+      skill_name: "Kubernetes",
+      Image: "",
+      width: 80,
+      height: 80,
+    },
 
   ];
   
   export const Backend_skill = [
     {
-      skill_name: "mySQL",
+      skill_name: "MySQL",
       Image: "/mysql.png",
       width: 80,
       height: 80,
     },
     {
-      skill_name: "Postgre",
+      skill_name: "PostgreSQL",
       Image: "/postgre.png",
       width: 80,
       height: 80,
     },
     {
-      skill_name: "Mongo db",
+      skill_name: "MongoDB",
       Image: "/mongodb.png",
       width: 40,
       height: 40,
@@ -172,7 +178,7 @@ export const Skill_data = [
       height: 55,
     },
     {
-      skill_name: "Next",
+      skill_name: "Next.js",
       Image: "/next.png",
       width: 70,
       height: 70,
@@ -182,6 +188,12 @@ export const Skill_data = [
       Image: "/pyspark.webp",
       width: 85,
       height: 85,
+    },
+    {
+      skill_name: "Databricks",
+      Image: "",
+      width: 80,
+      height: 80,
     },
     
   ];

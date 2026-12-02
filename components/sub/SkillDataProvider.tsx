@@ -4,7 +4,8 @@ import React from 'react'
 import {motion} from 'framer-motion'
 import { useInView } from 'react-intersection-observer'
 import Image from 'next/image';
-import { SiQuantconnect } from 'react-icons/si';
+import { IconType } from 'react-icons';
+import { SiDatabricks, SiKubernetes, SiQuantconnect } from 'react-icons/si';
 
 interface Props {
     src: string;
@@ -13,6 +14,15 @@ interface Props {
     index: number;
     skillName: string;
 }
+
+// Skills rendered from react-icons (brand colour) instead of an image in /public
+const ICON_SKILLS: Record<string, { Icon: IconType; color: string }> = {
+    "QuantConnect / LEAN": { Icon: SiQuantconnect, color: "#ff9d1b" },
+    "Databricks": { Icon: SiDatabricks, color: "#ff3621" },
+    "Kubernetes": { Icon: SiKubernetes, color: "#326ce5" },
+};
+
+const logoSize = "h-[40px] w-[40px] sm:h-[50px] sm:w-[50px] md:h-[60px] md:w-[60px] lg:h-[80px] lg:w-[80px]";
 
 const SkillDataProvider = ({ src, width, height, index, skillName} : Props) => {
     const {ref, inView} = useInView({
@@ -25,7 +35,8 @@ const SkillDataProvider = ({ src, width, height, index, skillName} : Props) => {
     }
 
     const animationDelay = 0.3
-    const imageClassName = `h-[40px] w-[40px] object-contain sm:h-[50px] sm:w-[50px] md:h-[60px] md:w-[60px] lg:h-[80px] lg:w-[80px] ${
+    const iconSkill = ICON_SKILLS[skillName]
+    const imageClassName = `${logoSize} object-contain ${
       skillName === "PyQt" ? "scale-125" : ""
     }`
 
@@ -38,26 +49,30 @@ const SkillDataProvider = ({ src, width, height, index, skillName} : Props) => {
   custom={index}
   transition={{delay: index * animationDelay}}
   tabIndex={0}
-  className="group relative flex items-center justify-center rounded-xl border border-white/0 p-2 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-400/30 hover:bg-white/5 hover:shadow-lg hover:shadow-cyan-500/10 focus-within:border-cyan-400/30"
+  className="group flex flex-col items-center gap-2 rounded-xl border border-white/0 p-2 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-400/30 hover:bg-white/5 hover:shadow-lg hover:shadow-cyan-500/10 focus-within:border-cyan-400/30"
   >
-    {skillName.includes("QuantConnect") ? (
-      <SiQuantconnect
-        aria-label="QuantConnect"
-        className="h-[40px] w-[40px] text-[#ff9d1b] sm:h-[50px] sm:w-[50px] md:h-[60px] md:w-[60px] lg:h-[80px] lg:w-[80px]"
-      />
-    ) : (
-      <Image
-        src={src}
-        width={width}
-        height={height}
-        alt={skillName}
-        loading="lazy"
-        className={imageClassName}
-      />
-    )}
-    <span className="pointer-events-none absolute -bottom-9 left-1/2 z-40 -translate-x-1/2 whitespace-nowrap rounded-md border border-white/10 bg-zinc-950/95 px-2.5 py-1 text-xs font-medium text-white opacity-0 shadow-lg transition-opacity duration-200 group-hover:opacity-100 group-focus-within:opacity-100">
+    <span className="whitespace-nowrap rounded-full border border-cyan-400/30 bg-[#0c0a24]/90 px-2.5 py-0.5 text-[10px] font-semibold tracking-wide text-cyan-100 shadow-sm shadow-cyan-500/10 transition-colors duration-300 group-hover:border-cyan-300/60 group-hover:text-white sm:text-xs">
       {skillName}
     </span>
+    <div className={`flex items-center justify-center ${logoSize}`}>
+      {iconSkill ? (
+        <iconSkill.Icon
+          aria-label={skillName}
+          role="img"
+          className={logoSize}
+          style={{ color: iconSkill.color }}
+        />
+      ) : (
+        <Image
+          src={src}
+          width={width}
+          height={height}
+          alt={skillName}
+          loading="lazy"
+          className={imageClassName}
+        />
+      )}
+    </div>
   </motion.div>
   )
 }

@@ -14,17 +14,6 @@ interface NewsItem {
 
 const newsItems: NewsItem[] = [
   {
-    id: 5,
-    date: "November 2026",
-    title: "New Quantitative Finance Projects",
-    content: (
-      <>
-        Published two systematic-trading research projects: <a href="https://github.com/mateorual/regime-aware-trend-following" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Regime-Aware Trend Following</a>, which measures how much look-ahead bias inflates HMM regime filters, and <a href="https://github.com/mateorual/portfolio-construction-lab" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Portfolio Construction Lab</a>, a walk-forward comparison of six portfolio construction methods.
-      </>
-    ),
-    category: "Project"
-  },
-  {
     id: 4,
     date: "November 2026",
     title: "M.Sc. in Artificial Intelligence Completed",
